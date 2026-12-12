@@ -24,10 +24,10 @@ To write a Socket program to transfer data between Client and Server.
 
 Server Side:
 
-#include <stdio.h>
-#include <winsock2.h>
+    #include <stdio.h>
+    #include <winsock2.h>
 
-int main() {
+    int main() {
     WSADATA wsa;
     SOCKET server_sock, client_sock;
     struct sockaddr_in server, client;
@@ -77,14 +77,14 @@ int main() {
     closesocket(server_sock);
     WSACleanup();
     return 0;
-}
-Client Side:
+    }
+    Client Side:
 
-#include <stdio.h>
-#include <string.h>
-#include <winsock2.h>
+     #include <stdio.h>
+    #include <string.h>
+    #include <winsock2.h>
 
-int main() {
+    int main() {
     WSADATA wsa;
     SOCKET sock;
     struct sockaddr_in server;
@@ -127,7 +127,7 @@ int main() {
     closesocket(sock);
     WSACleanup();
     return 0;
-}
+     }
     
 ## 🎯 RESULT
 Thus, a socket program was successfully written to transfer data between client and server, and its performance was studied.
